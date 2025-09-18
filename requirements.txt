@@ -1,0 +1,2 @@
+# Qoder Reset Tool Requirements
+colorama>=0.4.6
